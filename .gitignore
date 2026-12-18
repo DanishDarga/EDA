@@ -1,13 +1,7 @@
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Editor and OS files
-.vscode/
-.DS_Store
-Thumbs.db
+# This folder contains unrelated coursework; only include this project.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/Hepatitis_Final.ipynb
+!/HepatitisCdata.csv
