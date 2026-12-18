@@ -21,9 +21,11 @@ jupyter lab Hepatitis_Final.ipynb
 
 Keep `HepatitisCdata.csv` beside the notebook. The notebook reads it using a relative path.
 
-## Data and privacy
+## Data attribution and privacy
 
-The CSV contains row-level health measurements and disease categories. This repository is private; do not make it public or share the dataset unless you have verified its source, license, and permission to redistribute it. Review notebook outputs before sharing as well.
+The dataset is the UCI Machine Learning Repository's HCV data: Lichtinghagen, R., Klawonn, F., & Hoffmann, G. (2020). *HCV data* [Dataset]. https://doi.org/10.24432/C5D612. It is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+The records contain patient-level health measurements and disease categories. Although the source dataset is openly licensed, do not attempt to identify individuals. Review the notebook outputs before reusing or redistributing this project.
 
 ## Notes
 
